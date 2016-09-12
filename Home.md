@@ -11,7 +11,7 @@ DBに登録されているItemを複数取得し、JSON形式で返します。
 ## GET /api/items/:id
 選択されたIDのItemについて、詳細をJSONで返します。
 
-## POST /api/items
+## POST /api/items (body: Json)
 新規Itemを作成します。(Item.idは自動で割り振ります)
 現在、画像の登録はできません。
 
