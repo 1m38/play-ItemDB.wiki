@@ -17,6 +17,12 @@ DBに登録されているItemを複数取得し、JSON形式で返します。
 
 現在、画像の登録はできません。
 
+使用例:
+
+```
+curl -v -H "Accept: application/json" -H "Content-type: application/json" -X POST -d '{"title":"タイトル","description":"説明","price":1000,"picture_uri":""}' https://vast-citadel-66140-itemdb.herokuapp.com/api/items
+```
+
 ## PUT /api/items/:id (body: Json)
 Itemの情報を更新します。
 
