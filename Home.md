@@ -5,6 +5,7 @@ https://vast-citadel-66140-itemdb.herokuapp.com
 
 ## GET /api/items
 DBに登録されているItemを複数取得し、JSON形式で返します。
+
 (現状、以下の/api/show-allを呼んでいます。
 今後、例えば作成日時でソートし、10個ずつ返すようにしたい)
 
@@ -13,6 +14,7 @@ DBに登録されているItemを複数取得し、JSON形式で返します。
 
 ## POST /api/items (body: Json)
 新規Itemを作成します。(Item.idは自動で割り振ります)
+
 現在、画像の登録はできません。
 
 ## PUT /api/items/:id (body: Json)
@@ -26,7 +28,6 @@ Itemを削除します。
 
 ## /api/init
 DBに初期ダミーデータを登録します。
-(すでに対応IDにデータが登録されている場合はエラーが発生します。)
 
 ## /api/show-all
 DBに登録されている全Itemを取得し、JSON形式で返します。
